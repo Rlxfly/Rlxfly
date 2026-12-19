@@ -1,27 +1,9 @@
 <h1 align='center'> Hi there!</h1>
 
+<p align="center">
+  <img src="src/skirk-polaroid-manga.gif" width="420" alt="Skirk Polaroid Manga" />
+</p>
 
---------
-
-
-> * Just newbie
-> * I like learning programming language.
-> * Indonesia
-> * Commit almost 'every' day (boong bgt)
-> * Allways on Whatsapp
-> * `Thx`
---------
-
-`Currently learning`
-
-* JS
-* PHP
-* Ruby
-* HTML
-* CSS
-* SQLite
-
---------
 
 ![「Rʟxғʟʏ⁴̅⁰͍⁴̵」](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
 
